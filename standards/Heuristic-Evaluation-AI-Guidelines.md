@@ -65,7 +65,7 @@ To deliver objective, mathematical, and programmatic reports, the AI Agent must 
 ### 2.2 Mathematical Usability Health Score (UHS) Formula
 When reviewing a frame or selection collection, calculate the overall system layout grade using the following penalty-weighted algorithm:
 
-$$	ext{UHS} = 100 - \left( \sum_{i=1}^{n} w(S_i) ight)$$
+$$\text{UHS} = 100 - \left( \sum_{i=1}^{n} w(S_i) \right)$$
 
 Where $S_i$ represents an itemized individual heuristic violation, and $w(S_i)$ maps the absolute exponential severity penalty weight:
 *   Weight for Severity 1 ($w$) = $2$ points

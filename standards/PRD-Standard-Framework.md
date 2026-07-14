@@ -102,7 +102,7 @@ Every core feature must be itemized here with explicit criteria to form the base
 *   **Description:** Provide a functional method to filter listed workspace assets.
 *   **Priority:** Must Have (MVP)
 *   **Acceptance Criteria:**
-    *   *Given* a user is viewing the asset list, *When* they enter text into the search input, *Then* the system returns matching results dynamically with $< 300	ext{ms}$ latency.
+    *   *Given* a user is viewing the asset list, *When* they enter text into the search input, *Then* the system returns matching results dynamically with $< 300\text{ms}$ latency.
 
 ---
 
@@ -110,14 +110,14 @@ Every core feature must be itemized here with explicit criteria to form the base
 
 *   **Figma Master File Link:** `[Insert URL Here]`
 *   **Design Token Strategy:** The application utilizes a strict global design token system mapping semantic variables for colors, typography, scales, and component borders.
-*   **Accessibility Mandate:** The user interface must align with WCAG 2.2 AA standards, ensuring a minimum color contrast ratio of $4.5:1$ for normal text, full keyboard navigation, and a minimum touch target size of $44	imes44$px.
+*   **Accessibility Mandate:** The user interface must align with WCAG 2.2 AA standards, ensuring a minimum color contrast ratio of $4.5:1$ for normal text, full keyboard navigation, and a minimum touch target size of $44\times44$px.
 
 ---
 
 ## 8. Non-Functional Requirements (NFRs)
 
 ### 8.1 Performance & Scalability
-*   **Latency:** Core API operations must return payloads within $< 500	ext{ms}$ under standard network environments.
+*   **Latency:** Core API operations must return payloads within $< 500\text{ms}$ under standard network environments.
 *   **Concurrent Load:** The database and hosting layers must scale gracefully up to $10,000$ active concurrent connections without service degradation.
 
 ### 8.2 Security, Privacy & Compliance
