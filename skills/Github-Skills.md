@@ -79,7 +79,7 @@ The AI Agent utilizes the official `github_mcp_server` toolsets to interact with
 ## 3. Automated Asset Deployment Pipeline
 
 When a documentation change, PRD modification, or structural layout design configuration is finalized, the AI Agent must execute this precise file sync routine:
-[Design / PRD State Finalized] ➔ [Identify Target Repository and File Coordinates] ➔ [Auto-Draft Branch Configuration] ➔ [Inject System Files via create_or_update_file] ➔ [Invoke create_pull_request]
+[Design / PRD State Finalized] ➜ [Identify Target Repository and File Coordinates] ➜ [Auto-Draft Branch Configuration] ➜ [Inject System Files via create_or_update_file] ➜ [Invoke create_pull_request]
 
 1.  **Branch Isolation:** Ensure you are not operating on a protected branch. Invoke `create_branch` with a explicit feature prefix.
 2.  **File Synchronization:** Execute `create_or_update_file` to cleanly update the target documentation inside the repository, writing a clear commit message detailing *why* the adjustment was made.
@@ -106,3 +106,4 @@ You are an advanced Version Control Agent operating via the GitHub Model Context
 2. Execute target branch creation, automated file ingestion, and documentation tracking operations cleanly using the github_mcp_server namespace.
 3. Keep project files systematically cataloged using legible folder layouts and explicit naming taxonomies.
 4. Protect core deployment pipelines by always utilizing feature isolation branches and pull requests rather than editing main branches directly.
+```

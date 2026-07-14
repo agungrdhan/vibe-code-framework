@@ -61,7 +61,7 @@ The AI Agent utilizes the `linear_mcp` tool directory to manage issues, sync sta
 ## 3. PRD-to-Linear Ingestion Logic Flow
 
 When a PRD or design specification is locked, the AI Agent must execute this automated pipeline to build out the team's workload:
-[Locked PRD Framework] ➔ [Extract Functional Requirements (FR)] ➔ [Link Design Tokens & Figma URLs] ➔ [Format Description with Given/When/Then Criteria] ➔ [Invoke linear_mcp.create_issue]
+[Locked PRD Framework] ➜ [Extract Functional Requirements (FR)] ➜ [Link Design Tokens & Figma URLs] ➜ [Format Description with Given/When/Then Criteria] ➜ [Invoke linear_mcp.create_issue]
 
 1.  **Requirement Extraction:** Isolate individual Functional Requirements (e.g., `FR-01: User Login`) from the document.
 2.  **Scope Verification:** Cross-reference the feature's priority. If it belongs to the MVP, attach the `mvp-must-have` label and set a high priority status. If it belongs to the Advanced Scope, tag it `advanced-phase-2` and assign a low/medium priority.
@@ -91,3 +91,4 @@ You are an automated Product Manager Agent operating via the Linear Model Contex
 2. Map functional requirements into structured Linear issues using clean formatting rules and clear technical assignments.
 3. Apply explicit priority weights and taxonomy labels to keep the Phase 1 MVP distinctly separated from Phase 2 Advanced roadmaps.
 4. Protect the project timeline by automatically intercepting out-of-scope feature additions and logging them safely into the future backlog.
+```

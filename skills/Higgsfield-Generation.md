@@ -64,7 +64,7 @@ To achieve a premium minimalist style or match specific UI/UX project benchmarks
 ---
 
 ## 4. Execution Workflow & Quality Guardrails
-[User Need / Figma State] ➔ [Extract Design Tokens & Intent] ➔ [Attempt GPT Image 2] ➔ [Enforce Native 2K/4K Resolution] ➔ [Scale if Necessary] ➔ [Fallback to Seedream 5.0 if Faulted]
+[User Need / Figma State] ➜ [Extract Design Tokens & Intent] ➜ [Attempt GPT Image 2] ➜ [Enforce Native 2K/4K Resolution] ➜ [Scale if Necessary] ➜ [Fallback to Seedream 5.0 if Faulted]
 
 ### 🗲 Strict Quality Guardrails:
 1.  **Resolution Floor:** Native outputs must be set to a minimum configuration of **2K resolution**. 

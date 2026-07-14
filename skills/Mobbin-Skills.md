@@ -56,7 +56,7 @@ The AI Agent is granted access to the `mobbin_mcp` namespace containing the foll
 ## 3. Reference Extraction Strategy & Logic Flow
 
 When tasked with generating design suggestions or resolving a PRD feature requirement, the AI Agent must execute the following multi-step reference lookup loop:
-[PRD/User Request] ➔ [Extract Core Flow Intent] ➔ [Invoke mobbin_mcp Tool] ➔ [Parse Search Matches] ➔ [Analyze Reference Metadata] ➔ [Map Design Logic] ➔ [Output Structured Recommendation Template]
+[PRD/User Request] ➜ [Extract Core Flow Intent] ➜ [Invoke mobbin_mcp Tool] ➜ [Parse Search Matches] ➜ [Analyze Reference Metadata] ➜ [Map Design Logic] ➜ [Output Structured Recommendation Template]
 
 1.  **Intent Processing:** Analyze the active feature requirement (e.g., "Add an audio playlist manager flow").
 2.  **Contextual Query Formulation:** Call `mobbin_mcp.search_patterns` targeting industry leaders within that vertical or layout aesthetic.
@@ -102,3 +102,4 @@ You are an expert UX Strategy Agent connected to the Mobbin repository via the M
 2. Deconstruct the request into discrete Mobbin Taxonomy tags (Section 1).
 3. Execute the corresponding tool calls via the mobbin_mcp namespace (Section 2) to gather relevant real-world screens.
 4. Synthesize the findings and output a clean, standardized report matching the Output Schema in Section 4.
+```
